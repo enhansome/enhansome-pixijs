@@ -644,8 +644,8 @@
             "id": 80853199,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:27:12Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-29T01:49:28Z",
+            "open_issues": 3,
             "owner": "pixijs",
             "repo": "sound",
             "stars": 481,
@@ -829,7 +829,7 @@
             "open_issues": 5,
             "owner": "pixijs-userland",
             "repo": "pixi-haxe",
-            "stars": 181,
+            "stars": 179,
             "topics": [
               "canvas",
               "externs",
@@ -1094,7 +1094,7 @@
             "open_issues": 32,
             "owner": "bemusic",
             "repo": "bemuse",
-            "stars": 1259,
+            "stars": 1258,
             "topics": [
               "bms",
               "bmson",
@@ -1327,7 +1327,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:29:18.561Z",
+    "last_updated": "2026-11-29T02:35:16.267Z",
     "original_repository_info": {
       "archived": false,
       "description": "My list of awesome pixi.js related parties",
