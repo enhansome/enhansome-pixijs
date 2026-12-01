@@ -8,7 +8,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [github organization](https://github.com/pixijs).
 
-[github main repository](https://github.com/pixijs/pixi.js) ⭐ 48,958 | 🐛 474 | 🌐 TypeScript | 📅 2026-11-29.
+[github main repository](https://github.com/pixijs/pixi.js) ⭐ 48,965 | 🐛 479 | 🌐 TypeScript | 📅 2026-12-01.
 
 [pixijs.com](http://www.pixijs.com/) – official website.
 
@@ -72,7 +72,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [pixi-tween](https://github.com/Nazariglez/pixi-tween) ⚠️ Archived – tweens!
 
-[pixi-animate](https://github.com/jiborobot/pixi-animate) ⭐ 226 | 🐛 26 | 🌐 JavaScript | 📅 2023-10-05 – plugin for Pixi.js which provides a runtime for content export using PixiAnimate Extension.
+[pixi-animate](https://github.com/jiborobot/pixi-animate) ⭐ 226 | 🐛 26 | 🌐 JavaScript | 📅 2026-12-01 – plugin for Pixi.js which provides a runtime for content export using PixiAnimate Extension.
 
 [pixi-ease](https://github.com/davidfig/pixi-ease) ⭐ 113 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-06 - pixi.js animation library using easing functions
 
@@ -82,7 +82,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 # Filters, shaders, vfx
 
-[pixi-filters](https://github.com/pixijs/pixi-filters) ⭐ 1,161 | 🐛 51 | 🌐 TypeScript | 📅 2026-02-13 – some official filters.
+[pixi-filters](https://github.com/pixijs/pixi-filters) ⭐ 1,162 | 🐛 51 | 🌐 TypeScript | 📅 2026-02-13 – some official filters.
 
 [neutrinoparticles.pixi](https://www.npmjs.com/package/neutrinoparticles.pixi) - allows you to render NeutrinoParticles effects such as water stream
 
@@ -100,7 +100,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 # Audio
 
-[pixi-sound](https://github.com/pixijs/pixi-sound) ⭐ 481 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 – official WebAudio API playback without any Flash shims or HTML Audio fallback.
+[pixi-sound](https://github.com/pixijs/pixi-sound) ⭐ 481 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 – official WebAudio API playback without any Flash shims or HTML Audio fallback.
 
 [sound.js](https://github.com/kittykatattack/sound.js) ⭐ 317 | 🐛 17 | 🌐 JavaScript | 📅 2024-04-25 – a micro-library to load, play and generate sound effects and music for games and interactive applications.
 
@@ -162,7 +162,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [breakout](https://github.com/Bonnee/breakthefuckout) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2016-10-22 – breakout game made in JavaScript and Pixi.js.
 
-[duckhunt](https://github.com/MattSurabian/DuckHunt-JS) ⭐ 639 | 🐛 14 | 🌐 JavaScript | 📅 2026-06-30 – DuckHunt ported to JS and HTML5.
+[duckhunt](https://github.com/MattSurabian/DuckHunt-JS) ⭐ 640 | 🐛 14 | 🌐 JavaScript | 📅 2026-06-30 – DuckHunt ported to JS and HTML5.
 
 [doom-lgs](https://github.com/matiasbeckerle/doom-lgs) ⭐ 40 | 🐛 0 | 🌐 JavaScript | 📅 2015-06-12 – a multiplayer Node.js light gun shooter inspired on Doom.
 
@@ -178,4 +178,4 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
