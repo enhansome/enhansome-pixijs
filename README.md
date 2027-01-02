@@ -8,7 +8,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [github organization](https://github.com/pixijs).
 
-[github main repository](https://github.com/pixijs/pixi.js) ⭐ 48,985 | 🐛 483 | 🌐 TypeScript | 📅 2026-12-01.
+[github main repository](https://github.com/pixijs/pixi.js) ⭐ 49,422 | 🐛 598 | 🌐 TypeScript | 📅 2026-12-23.
 
 [pixijs.com](http://www.pixijs.com/) – official website.
 
@@ -28,11 +28,11 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [pixi-richtext](https://github.com/avgjs/pixi-richtext) ⚠️ Archived – SDF text plugin.
 
-[pixi-display](https://github.com/pixijs/pixi-display) ⭐ 231 | 🐛 43 | 🌐 TypeScript | 📅 2024-12-20 – allows to change rendering order of pixi-v4 containers without changing the stage, z-index for the win.
+[pixi-display](https://github.com/pixijs/pixi-display) ⭐ 230 | 🐛 43 | 🌐 TypeScript | 📅 2024-12-20 – allows to change rendering order of pixi-v4 containers without changing the stage, z-index for the win.
 
 [pixi-picture](https://github.com/pixijs/pixi-picture) ⭐ 68 | 🐛 15 | 🌐 TypeScript | 📅 2025-06-04 – top-quality render for sprites, removes any artifacts that are present in basic sprite.
 
-[pixi-tilemap](https://github.com/pixijs/pixi-tilemap) ⭐ 330 | 🐛 52 | 🌐 TypeScript | 📅 2025-07-14 – tilemaps with ease.
+[pixi-tilemap](https://github.com/pixijs/pixi-tilemap) ⭐ 331 | 🐛 52 | 🌐 TypeScript | 📅 2025-07-14 – tilemaps with ease.
 
 [pixi-sdf-text](https://github.com/PixelsCommander/pixi-sdf-text) ⭐ 100 | 🐛 6 | 🌐 JavaScript | 📅 2019-05-17 – most efficient text rendering approach for webgl now in pixi.
 
@@ -44,7 +44,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [pixi-heaven](https://github.com/gameofbombs/pixi-heaven) ⭐ 116 | 🐛 15 | 🌐 TypeScript | 📅 2024-12-20 – runtime atlas, double tint for sprites, fastest glsl-calculated sprite masks.
 
-[pixi-viewport](https://github.com/davidfig/pixi-viewport) ⭐ 1,227 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 – a highly configurable viewport/2D camera designed to work with pixi.js.
+[pixi-viewport](https://github.com/davidfig/pixi-viewport) ⭐ 1,231 | 🐛 11 | 🌐 TypeScript | 📅 2027-01-01 – a highly configurable viewport/2D camera designed to work with pixi.js.
 
 [canvas-latex](https://github.com/CurriculumAssociates/canvas-latex) – render latex formulas in pixi.js.
 
@@ -56,15 +56,15 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 # Debug
 
-[pixi-inspector](https://github.com/bfanger/pixi-inspector) ⭐ 419 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-31 – awesome [plugin for chrome](https://chrome.google.com/webstore/detail/pixi-inspector/aamddddknhcagpehecnhphigffljadon), visually inspect and modify nodes in your scene graph.
+[pixi-inspector](https://github.com/bfanger/pixi-inspector) ⭐ 421 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-24 – awesome [plugin for chrome](https://chrome.google.com/webstore/detail/pixi-inspector/aamddddknhcagpehecnhphigffljadon), visually inspect and modify nodes in your scene graph.
 
-[pixi-console](https://github.com/jkanchelov/pixi-console) ⭐ 44 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-18 - adds a container that shows console log. Useful on mobile devices.
+[pixi-console](https://github.com/jkanchelov/pixi-console) ⭐ 44 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-23 - adds a container that shows console log. Useful on mobile devices.
 
 [gstatsjs](https://github.com/eXponenta/gstatsjs) ⚠️ Archived - shows several texture-related metrics, like drawcalls. Works with Pixi, Phaser, can be integrated in custom renderers.
 
 # Animate
 
-[pixi-spine](https://github.com/pixijs/pixi-spine) ⭐ 625 | 🐛 194 | 🌐 TypeScript | 📅 2025-03-24 – port of official [spine](http://esotericsoftware.com/)-ts runtime to pixi.
+[pixi-spine](https://github.com/pixijs/pixi-spine) ⭐ 626 | 🐛 193 | 🌐 TypeScript | 📅 2025-03-24 – port of official [spine](http://esotericsoftware.com/)-ts runtime to pixi.
 
 [pixi-action](https://github.com/hustcc/pixi-action) ⭐ 68 | 🐛 2 | 🌐 HTML | 📅 2017-12-27 – animations in Cocos2d-x style.
 
@@ -72,9 +72,9 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [pixi-tween](https://github.com/Nazariglez/pixi-tween) ⚠️ Archived – tweens!
 
-[pixi-animate](https://github.com/jiborobot/pixi-animate) ⭐ 226 | 🐛 26 | 🌐 JavaScript | 📅 2026-12-01 – plugin for Pixi.js which provides a runtime for content export using PixiAnimate Extension.
+[pixi-animate](https://github.com/jiborobot/pixi-animate) ⭐ 228 | 🐛 26 | 🌐 JavaScript | 📅 2026-12-01 – plugin for Pixi.js which provides a runtime for content export using PixiAnimate Extension.
 
-[pixi-ease](https://github.com/davidfig/pixi-ease) ⭐ 113 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-06 - pixi.js animation library using easing functions
+[pixi-ease](https://github.com/davidfig/pixi-ease) ⭐ 115 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-08 - pixi.js animation library using easing functions
 
 \[pixi-animate-extension] – Custom Platform Plugin for Adobe Animate CC (Formerly Adobe Flash CC) - to export animation for the Pixi.js renderer.
 
@@ -82,7 +82,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 # Filters, shaders, vfx
 
-[pixi-filters](https://github.com/pixijs/pixi-filters) ⭐ 1,165 | 🐛 51 | 🌐 TypeScript | 📅 2026-02-13 – some official filters.
+[pixi-filters](https://github.com/pixijs/pixi-filters) ⭐ 1,183 | 🐛 48 | 🌐 TypeScript | 📅 2026-12-09 – some official filters.
 
 [neutrinoparticles.pixi](https://www.npmjs.com/package/neutrinoparticles.pixi) - allows you to render NeutrinoParticles effects such as water stream
 
@@ -94,27 +94,27 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [gown.js](https://github.com/GreyRook/gown.js) ⭐ 226 | 🐛 52 | 🌐 JavaScript | 📅 2026-11-05 – UI system for pixi.js inspired by [feathers-ui](https://feathersui.com/).
 
-[dat.gui](https://github.com/dataarts/dat.gui) ⭐ 7,731 | 🐛 125 | 🌐 JavaScript | 📅 2026-06-21 – DOM-based GUI can be used as dev tools on top of pixi.
+[dat.gui](https://github.com/dataarts/dat.gui) ⭐ 7,728 | 🐛 125 | 🌐 JavaScript | 📅 2026-06-21 – DOM-based GUI can be used as dev tools on top of pixi.
 
 [heatmap](https://github.com/nconrad/heatmap) ⭐ 18 | 🐛 20 | 🌐 JavaScript | 📅 2023-01-14 – WebGL Heatmap Viewer for Bioinformatics and Big Data.
 
 # Audio
 
-[pixi-sound](https://github.com/pixijs/pixi-sound) ⭐ 482 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 – official WebAudio API playback without any Flash shims or HTML Audio fallback.
+[pixi-sound](https://github.com/pixijs/pixi-sound) ⭐ 484 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-29 – official WebAudio API playback without any Flash shims or HTML Audio fallback.
 
-[sound.js](https://github.com/kittykatattack/sound.js) ⭐ 317 | 🐛 17 | 🌐 JavaScript | 📅 2024-04-25 – a micro-library to load, play and generate sound effects and music for games and interactive applications.
+[sound.js](https://github.com/kittykatattack/sound.js) ⭐ 316 | 🐛 17 | 🌐 JavaScript | 📅 2024-04-25 – a micro-library to load, play and generate sound effects and music for games and interactive applications.
 
 # Particles
 
-[pixi-particles](https://github.com/pixijs/pixi-particles) ⭐ 854 | 🐛 18 | 🌐 TypeScript | 📅 2026-01-09 – official particles plugin.
+[pixi-particles](https://github.com/pixijs/pixi-particles) ⭐ 858 | 🐛 18 | 🌐 TypeScript | 📅 2026-01-09 – official particles plugin.
 
-[pixi-particles-editor](https://github.com/pixijs/pixi-particles-editor) ⭐ 75 | 🐛 11 | 🌐 JavaScript | 📅 2024-12-21 – see online [demo](http://pixijs.github.io/pixi-particles-editor/).
+[pixi-particles-editor](https://github.com/pixijs/pixi-particles-editor) ⭐ 76 | 🐛 11 | 🌐 JavaScript | 📅 2024-12-21 – see online [demo](http://pixijs.github.io/pixi-particles-editor/).
 
 # Game Engines
 
 [chocolatier](https://github.com/alexkehayias/chocolatier) ⚠️ Archived – ClojureScript game/engine using Pixi.js for rendering.
 
-[hexi](https://github.com/kittykatattack/hexi) ⭐ 560 | 🐛 47 | 🌐 JavaScript | 📅 2019-03-23 – minimalistic game engine with pixi rendering.
+[hexi](https://github.com/kittykatattack/hexi) ⭐ 561 | 🐛 47 | 🌐 JavaScript | 📅 2019-03-23 – minimalistic game engine with pixi rendering.
 
 [pixi-engine](https://github.com/gamestdio/pixi-engine) ⭐ 77 | 🐛 2 | 🌐 TypeScript | 📅 2018-05-22 - Provides a minimal engine-like structure for developing games with PixiJS
 
@@ -122,13 +122,13 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [pixi-haxe](https://github.com/pixijs/pixi-haxe) ⚠️ Archived – externs for [haxe](haxe.org) compiler.
 
-[react-pixi](https://github.com/Izzimach/react-pixi) ⭐ 743 | 🐛 10 | 🌐 JavaScript | 📅 2018-10-25 – integration for facebook's framework.
+[react-pixi](https://github.com/Izzimach/react-pixi) ⭐ 744 | 🐛 10 | 🌐 JavaScript | 📅 2018-10-25 – integration for facebook's framework.
 
 [pixi.scala.js](https://github.com/scalajs-io/pixijs) ⭐ 7 | 🐛 0 | 🌐 Scala | 📅 2019-06-17 – externs for scala.js compiler.
 
-[react-pixi-fiber](https://github.com/michalochman/react-pixi-fiber) ⭐ 881 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 – integration with react.js framework.
+[react-pixi-fiber](https://github.com/michalochman/react-pixi-fiber) ⭐ 880 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-22 – integration with react.js framework.
 
-[react-pixi](https://github.com/inlet/react-pixi) ⭐ 2,895 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-25 – another react.js integration with custom renderer, reconcilation, etc.
+[react-pixi](https://github.com/inlet/react-pixi) ⭐ 2,897 | 🐛 50 | 🌐 TypeScript | 📅 2026-12-22 – another react.js integration with custom renderer, reconcilation, etc.
 
 [RobotlegsJS-Pixi](https://github.com/RobotlegsJS/RobotlegsJS-Pixi) ⭐ 26 | 🐛 2 | 🌐 TypeScript | 📅 2021-06-11 – RobotlegsJS framework integration with PixiJS.
 
@@ -140,7 +140,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [kittenattack](https://github.com/kittykatattack) – check that person github repositories, most of them are incredibly suited for learning.
 
-[learningPixi](https://github.com/kittykatattack/learningPixi) ⭐ 4,403 | 🐛 62 | 📅 2021-09-11 – definitive guide to game development with pixi.
+[learningPixi](https://github.com/kittykatattack/learningPixi) ⭐ 4,401 | 🐛 62 | 📅 2021-09-11 – definitive guide to game development with pixi.
 
 # Forks
 
@@ -150,7 +150,7 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [TexturePacker](https://www.codeandweb.com/texturepacker) – sprite sheet packer for PixiJS with graphical user interface and command line. Optimizes sprite sheets for best render quality and low memory usage.
 
-[spritesheet.js](https://github.com/krzysztof-o/spritesheet.js) ⭐ 567 | 🐛 33 | 🌐 JavaScript | 📅 2026-03-04 – is command-line spritesheet (a.k.a. Texture Atlas) generator written in node.js. Support export to pixi.js
+[spritesheet.js](https://github.com/krzysztof-o/spritesheet.js) ⭐ 568 | 🐛 32 | 🌐 JavaScript | 📅 2026-03-04 – is command-line spritesheet (a.k.a. Texture Atlas) generator written in node.js. Support export to pixi.js
 
 [SpriteIlluminator](https://www.codeandweb.com/spriteilluminator) – normal map generator for sprites. Allows creating awesome dynamic light effects.
 
@@ -158,11 +158,11 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 [polyball](https://github.com/polyball/polyball) ⭐ 11 | 🐛 16 | 🌐 JavaScript | 📅 2016-05-26 – fast, multiplayer, physics-driven tennis in two dimensions..
 
-[bemuse](https://github.com/bemusic/bemuse) ⭐ 1,258 | 🐛 32 | 🌐 TypeScript | 📅 2026-10-08 – web-based online rhythm action game. Based on HTML5 technologies, React, Redux and Pixi.js.
+[bemuse](https://github.com/bemusic/bemuse) ⭐ 1,259 | 🐛 32 | 🌐 TypeScript | 📅 2026-10-08 – web-based online rhythm action game. Based on HTML5 technologies, React, Redux and Pixi.js.
 
 [breakout](https://github.com/Bonnee/breakthefuckout) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2016-10-22 – breakout game made in JavaScript and Pixi.js.
 
-[duckhunt](https://github.com/MattSurabian/DuckHunt-JS) ⭐ 640 | 🐛 14 | 🌐 JavaScript | 📅 2026-06-30 – DuckHunt ported to JS and HTML5.
+[duckhunt](https://github.com/MattSurabian/DuckHunt-JS) ⭐ 641 | 🐛 14 | 🌐 JavaScript | 📅 2026-06-30 – DuckHunt ported to JS and HTML5.
 
 [doom-lgs](https://github.com/matiasbeckerle/doom-lgs) ⭐ 40 | 🐛 0 | 🌐 JavaScript | 📅 2015-06-12 – a multiplayer Node.js light gun shooter inspired on Doom.
 
@@ -178,4 +178,4 @@ A list of useful libs/resources/tools for renowned html5 rendering framework
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

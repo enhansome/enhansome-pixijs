@@ -48,7 +48,7 @@
             "open_issues": 43,
             "owner": "pixijs-userland",
             "repo": "layers",
-            "stars": 231,
+            "stars": 230,
             "topics": [
               "pixijs"
             ]
@@ -92,7 +92,7 @@
             "open_issues": 52,
             "owner": "pixijs-userland",
             "repo": "tilemap",
-            "stars": 330,
+            "stars": 331,
             "topics": [
               "canvas",
               "tilemap",
@@ -223,11 +223,11 @@
             "id": 101721794,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T15:57:22Z",
-            "open_issues": 10,
+            "last_commit": "2027-01-01T16:34:01Z",
+            "open_issues": 11,
             "owner": "pixijs-userland",
             "repo": "pixi-viewport",
-            "stars": 1227,
+            "stars": 1231,
             "topics": [
               "2d-camera",
               "bounce",
@@ -278,11 +278,11 @@
             "id": 37883022,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-10-31T11:44:21Z",
+            "last_commit": "2026-12-24T23:11:42Z",
             "open_issues": 4,
             "owner": "bfanger",
             "repo": "pixi-inspector",
-            "stars": 419,
+            "stars": 421,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -299,8 +299,8 @@
             "id": 119281621,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-18T15:24:10Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-23T15:23:36Z",
+            "open_issues": 9,
             "owner": "yordan-kanchelov",
             "repo": "pixi-console",
             "stars": 44,
@@ -358,10 +358,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2025-03-24T11:57:30Z",
-            "open_issues": 194,
+            "open_issues": 193,
             "owner": "pixijs-userland",
             "repo": "spine",
-            "stars": 625,
+            "stars": 626,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -413,7 +413,7 @@
             "open_issues": 3,
             "owner": "avgjs",
             "repo": "pixi-live2d",
-            "stars": 680,
+            "stars": 681,
             "topics": [
               "live2d",
               "pixi",
@@ -460,7 +460,7 @@
             "open_issues": 26,
             "owner": "pixijs-userland",
             "repo": "animate",
-            "stars": 226,
+            "stars": 228,
             "topics": [
               "animation",
               "es6-javascript",
@@ -483,11 +483,11 @@
             "id": 103220391,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-06T19:09:18Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-08T08:57:07Z",
+            "open_issues": 1,
             "owner": "davidfig",
             "repo": "pixi-ease",
-            "stars": 113,
+            "stars": 115,
             "topics": [
               "animate",
               "ease",
@@ -590,7 +590,7 @@
             "open_issues": 125,
             "owner": "dataarts",
             "repo": "dat.gui",
-            "stars": 7731,
+            "stars": 7728,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -640,15 +640,15 @@
           "repo_info": {
             "archived": false,
             "description": "WebAudio API playback library, with filters. Modern audio playback for modern browsers.",
-            "homepage": "https://pixijs.io/sound/examples/",
+            "homepage": "https://pixijs.io/sound/",
             "id": 80853199,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T11:44:44Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-29T07:10:57Z",
+            "open_issues": 4,
             "owner": "pixijs",
             "repo": "sound",
-            "stars": 482,
+            "stars": 484,
             "topics": [
               "javascript-library",
               "pixi",
@@ -676,7 +676,7 @@
             "open_issues": 17,
             "owner": "kittykatattack",
             "repo": "sound.js",
-            "stars": 317,
+            "stars": 316,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -703,7 +703,7 @@
             "open_issues": 18,
             "owner": "pixijs-userland",
             "repo": "particle-emitter",
-            "stars": 854,
+            "stars": 858,
             "topics": [
               "javascript-library",
               "particles",
@@ -728,7 +728,7 @@
             "open_issues": 11,
             "owner": "pixijs-userland",
             "repo": "particle-emitter-editor",
-            "stars": 75,
+            "stars": 76,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -755,7 +755,7 @@
             "open_issues": 3,
             "owner": "alexkehayias",
             "repo": "chocolatier",
-            "stars": 429,
+            "stars": 428,
             "topics": [
               "clojure",
               "clojurescript",
@@ -781,7 +781,7 @@
             "open_issues": 47,
             "owner": "kittykatattack",
             "repo": "hexi",
-            "stars": 560,
+            "stars": 561,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -829,7 +829,7 @@
             "open_issues": 5,
             "owner": "pixijs-userland",
             "repo": "pixi-haxe",
-            "stars": 179,
+            "stars": 178,
             "topics": [
               "canvas",
               "externs",
@@ -859,7 +859,7 @@
             "open_issues": 10,
             "owner": "Izzimach",
             "repo": "react-pixi",
-            "stars": 743,
+            "stars": 744,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -905,11 +905,11 @@
             "id": 116292940,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T18:52:58Z",
+            "last_commit": "2026-12-22T18:04:03Z",
             "open_issues": 0,
             "owner": "KalambaGames",
             "repo": "react-pixi-fiber",
-            "stars": 881,
+            "stars": 880,
             "topics": [
               "pixi",
               "pixijs",
@@ -932,11 +932,11 @@
             "id": 125637394,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T10:03:37Z",
-            "open_issues": 46,
+            "last_commit": "2026-12-22T23:01:03Z",
+            "open_issues": 50,
             "owner": "pixijs",
             "repo": "pixi-react",
-            "stars": 2895,
+            "stars": 2897,
             "topics": [
               "pixi",
               "react",
@@ -992,7 +992,7 @@
             "open_issues": 62,
             "owner": "kittykatattack",
             "repo": "learningPixi",
-            "stars": 4403,
+            "stars": 4401,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -1043,10 +1043,10 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-03-04T01:13:39Z",
-            "open_issues": 33,
+            "open_issues": 32,
             "owner": "krzysztof-o",
             "repo": "spritesheet.js",
-            "stars": 567,
+            "stars": 568,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:51.874Z"
@@ -1094,7 +1094,7 @@
             "open_issues": 32,
             "owner": "bemusic",
             "repo": "bemuse",
-            "stars": 1258,
+            "stars": 1259,
             "topics": [
               "bms",
               "bmson",
@@ -1156,7 +1156,7 @@
             "open_issues": 14,
             "owner": "MattSurabian",
             "repo": "DuckHunt-JS",
-            "stars": 640,
+            "stars": 641,
             "topics": [
               "audio",
               "canvas",
@@ -1327,7 +1327,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T16:59:29.776Z",
+    "last_updated": "2027-01-02T02:11:40.564Z",
     "original_repository_info": {
       "archived": false,
       "description": "My list of awesome pixi.js related parties",
